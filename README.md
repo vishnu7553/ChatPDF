@@ -96,7 +96,7 @@ mkdir -p EMBEDDINGS
 
 ## Running the Application
 
-### Run with Makefile (Recommended)
+### Run with Makefile 
 
 ```
 make run
