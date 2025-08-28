@@ -1,0 +1,6 @@
+streamlit
+PyMuPDF
+ollama
+numpy
+langchain-text-splitters
+langchain-core

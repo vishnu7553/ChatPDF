@@ -1,0 +1,21 @@
+# Ignore sample PDFs
+PDF/
+
+# Ignore virtual environment
+RAG/
+
+# Ignore dynamically created embeddings
+EMBEDDINGS/
+
+# Ignore practice script
+practice.py
+
+# Byte-compiled / cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS-specific files
+.DS_Store
+Thumbs.db
