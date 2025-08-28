@@ -54,7 +54,7 @@ chatpdf/
 ### 1. Clone the Repository
 
 ```
-git clone https://github.com/your-username/chatpdf.git
+git clone https://github.com/vishnu7553/ChatPDF.git
 cd chatpdf
 ```
 
