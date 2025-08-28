@@ -68,7 +68,7 @@ ollama pull llama3.2:1b
 # ollama pull tinyllama
 ```
 
-### 3. Setup with Makefile (Recommended)
+### 3. Setup with Makefile
 
 ```
 make setup
@@ -81,7 +81,7 @@ This will:
 * Ensure the `EMBEDDINGS/` directory exists
 * Verify/download required Ollama models
 
-### 4. Manual Setup (Alternative)
+### 4. Manual Setup
 
 ```
 python3 -m venv .venv
